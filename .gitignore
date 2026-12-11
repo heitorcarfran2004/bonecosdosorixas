@@ -4,3 +4,6 @@ node_modules/
 _prints/
 .vercel
 .env*
+
+.vercel
+.env*
